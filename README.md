@@ -151,15 +151,7 @@ DawoodTech — Week 4 Internship Task
 
 ### GitHub Repository
 
-Repository is initialized and committed locally. To push to your existing GitHub repo:
-
-```bash
-cd Week4-Advanced-ML-Optimization
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
-
-Replace the URL with your GitHub repository link, then add it here for submission.
+**Repository URL:** https://github.com/Hassanmahmood4/DawoodTech_Week4
 
 ### Reproduce the full workflow
 
